@@ -1,0 +1,16 @@
+{
+  "threshold": 2,
+  "cooldown": 60,
+  "observations": [
+    {
+      "service": "demo",
+      "at": 10,
+      "healthy": false
+    },
+    {
+      "service": "demo",
+      "at": 20,
+      "healthy": false
+    }
+  ]
+}

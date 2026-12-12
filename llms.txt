@@ -1,0 +1,18 @@
+# UnlimitedBD Service Watchdog
+
+> Track repeated service health observations in a durable local SQLite state store and emit bounded, cooldown-aware recovery recommendations.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Operator-selected local state database, threshold and cooldown, ordered health observations.
+
+Outputs: Persistent per-service consecutive failure state and recommendation events.
+
+Limits: Does not start, stop or restart services or run commands. Recommendations require independent operator approval. Timestamps and observations are supplied externally; single local writer, no distributed fencing.
